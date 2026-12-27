@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Tags on TVPPS Online Tools — English Guides</title>
-		<link>https://tvpps-en.go.altare.global/tags/</link>
+		<link>https://en.tvpps.com/tags/</link>
 		<description>Recent content in Tags on TVPPS Online Tools — English Guides</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -10,6 +10,6 @@
 		
 		
 		
-			<atom:link href="https://tvpps-en.go.altare.global/tags/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://en.tvpps.com/tags/index.xml" rel="self" type="application/rss+xml" />
 	</channel>
 </rss>
