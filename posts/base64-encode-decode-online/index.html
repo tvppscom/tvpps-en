@@ -55,7 +55,7 @@ a{color:#d9480f}
 <li><strong>Config files</strong> store certificates and keys in Base64 blocks (PEM format).</li>
 </ul>
 <h2 id="base64-is-not-encryption">Base64 is not encryption</h2>
-<p>This is the most common misunderstanding. Base64 only <em>represents</em> data differently; it hides nothing. Never use it to protect passwords or secrets. For real protection you need hashing (for passwords) or proper encryption such as AES — both are available in the <a href="https://www.tvpps.com/">www.tvpps.com toolbox</a>.</p>
+<p>This is the most common misunderstanding. Base64 only <em>represents</em> data differently; it hides nothing. Never use it to protect passwords or secrets. For real protection you need hashing (for passwords) or proper encryption such as AES — both are available in the <a href="https://www.tvpps.com/">www.tvpps.com toolbox</a>. Our <a href="../../posts/md5-hash-generator-online/">MD5 hash generator guide</a> explains how one-way hashing differs from encoding, and where MD5 is still safe to use.</p>
 <h2 id="watch-out-for-character-encoding">Watch out for character encoding</h2>
 <p>Text is bytes plus an encoding. If you encode Chinese or emoji text, make sure both sides agree on UTF-8, otherwise the decoded text will be garbled. The tool at <a href="https://www.tvpps.com/base64/">www.tvpps.com/base64</a> handles UTF-8 text, so round-tripping multilingual strings works as expected.</p>
 <p>Next time you meet a mysterious string ending in <code>=</code>, paste it into the decoder and see what it really says.</p>

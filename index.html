@@ -43,6 +43,12 @@ a{color:#d9480f}
 <section class="posts">
   
   <article class="card">
+    <h2><a href="#md5-hash-generator-online">MD5 Hash Generator Online: Create 16-Bit and 32-Bit MD5 Hashes Free</a></h2>
+    <p>How to generate an MD5 hash online for free with the MD5 tool at www.tvpps.com, what 16-bit and 32-bit hashes mean, and where MD5 is still safe to use.</p>
+    <a class="read" href="#md5-hash-generator-online">Read the guide →</a>
+  </article>
+  
+  <article class="card">
     <h2><a href="#nosla-winter-2026-cheap-vps-deals">NoSLA Winter 2026 Cheap VPS Deals: China-Optimized Routes from CNY 179/Year</a></h2>
     <p>NoSLA Winter 2026 VPS deals from CNY 179/year in Los Angeles with CN2, 9929 and CMIN2 China-optimized routes, plus San Jose, Frankfurt and Tokyo plans compared.</p>
     <a class="read" href="#nosla-winter-2026-cheap-vps-deals">Read the guide →</a>
@@ -91,6 +97,37 @@ a{color:#d9480f}
   </article>
   
 </section>
+
+<article class="post" id="md5-hash-generator-online" style="margin:24px 0">
+  <h2>MD5 Hash Generator Online: Create 16-Bit and 32-Bit MD5 Hashes Free</h2>
+  <p>Need a quick fingerprint for a piece of text — to check whether two strings match, verify a downloaded file, or compare a value against a database? An <strong>MD5 hash generator online</strong> turns any text into a fixed 32-character hexadecimal string in one click. The same input always produces the same hash, and even a one-character change produces a completely different result.</p>
+<h2 id="how-to-generate-an-md5-hash-online">How to generate an MD5 hash online</h2>
+<ol>
+<li>Open the free <a href="https://www.tvpps.com/md5/">MD5 hash generator at www.tvpps.com</a>.</li>
+<li>Type or paste your text into the input box.</li>
+<li>Read the result: the tool shows the 32-bit hash and the shorter 16-bit version, in both upper and lower case.</li>
+<li>Copy the version your system expects — most software uses the 32-bit lowercase form.</li>
+</ol>
+<p>For example, the text <code>hello</code> hashes to:</p>
+<p><code>5d41402abc4b2a76b9719d911017c592</code></p>
+<p>Hashing an empty string gives <code>d41d8cd98f00b204e9800998ecf8427e</code> — a handy value to recognize when a field was accidentally left blank.</p>
+<h2 id="16-bit-vs-32-bit-md5">16-bit vs. 32-bit MD5</h2>
+<p>A full MD5 hash is 128 bits, written as 32 hexadecimal characters. The so-called 16-bit version is simply the middle 16 characters of that string, kept for compatibility with older systems (some legacy Chinese software and databases still store the short form). For <code>hello</code>, the 16-bit hash is <code>bc4b2a76b9719d91</code>. If a login form or API asks for a 16-character MD5, this is the value it wants; otherwise, always prefer the full 32 characters.</p>
+<h2 id="where-md5-is-still-fine-to-use">Where MD5 is still fine to use</h2>
+<ul>
+<li><strong>File integrity checks</strong> — compare the MD5 of a download against the publisher&rsquo;s checksum to catch corrupted transfers.</li>
+<li><strong>Change detection</strong> — hash a config file or dataset today and again tomorrow; if the hash changed, something changed.</li>
+<li><strong>Cache keys and deduplication</strong> — turn long strings or URLs into short, stable identifiers.</li>
+<li><strong>Legacy compatibility</strong> — older systems, game saves and APIs that already speak MD5.</li>
+</ul>
+<h2 id="where-md5-is-not-safe">Where MD5 is NOT safe</h2>
+<p>MD5 is fast and its collisions are well documented, so it must not protect anything secret. Never store user passwords as plain MD5 hashes — use a dedicated password hashing function such as bcrypt or Argon2 instead. Likewise, do not rely on MD5 alone to prove a file is authentic when an attacker could tamper with it; SHA-256 is the right tool there. The <a href="https://www.tvpps.com/">www.tvpps.com toolbox</a> also offers SHA/SHA-256 hashing when you need the stronger option.</p>
+<h2 id="hashing-is-not-encoding">Hashing is not encoding</h2>
+<p>Unlike <a href="./posts/base64-encode-decode-online/">Base64</a>, which can always be decoded back to the original text, MD5 is one-way: there is no &ldquo;MD5 decrypt&rdquo; that reverses a hash. If a website claims to decrypt MD5, it is only looking the hash up in a database of previously seen values. That is exactly why weak passwords hashed with MD5 are so easy to crack.</p>
+<p>Bookmark the <a href="https://www.tvpps.com/md5/">MD5 hash generator</a> for the next time you need a fingerprint in a hurry, and browse our <a href="./posts/free-online-developer-tools/">free online developer tools guide</a> for the rest of the toolbox.</p>
+
+  <div class="cta"><p><strong>Try it free:</strong> <a href="https://www.tvpps.com/md5/">MD5 Hash Generator</a> at www.tvpps.com — no sign-up, works in your browser.</p></div>
+</article>
 
 <article class="post" id="nosla-winter-2026-cheap-vps-deals" style="margin:24px 0">
   <h2>NoSLA Winter 2026 Cheap VPS Deals: China-Optimized Routes from CNY 179/Year</h2>
@@ -389,7 +426,7 @@ a{color:#d9480f}
 <li><strong>Config files</strong> store certificates and keys in Base64 blocks (PEM format).</li>
 </ul>
 <h2 id="base64-is-not-encryption">Base64 is not encryption</h2>
-<p>This is the most common misunderstanding. Base64 only <em>represents</em> data differently; it hides nothing. Never use it to protect passwords or secrets. For real protection you need hashing (for passwords) or proper encryption such as AES — both are available in the <a href="https://www.tvpps.com/">www.tvpps.com toolbox</a>.</p>
+<p>This is the most common misunderstanding. Base64 only <em>represents</em> data differently; it hides nothing. Never use it to protect passwords or secrets. For real protection you need hashing (for passwords) or proper encryption such as AES — both are available in the <a href="https://www.tvpps.com/">www.tvpps.com toolbox</a>. Our <a href="./posts/md5-hash-generator-online/">MD5 hash generator guide</a> explains how one-way hashing differs from encoding, and where MD5 is still safe to use.</p>
 <h2 id="watch-out-for-character-encoding">Watch out for character encoding</h2>
 <p>Text is bytes plus an encoding. If you encode Chinese or emoji text, make sure both sides agree on UTF-8, otherwise the decoded text will be garbled. The tool at <a href="https://www.tvpps.com/base64/">www.tvpps.com/base64</a> handles UTF-8 text, so round-tripping multilingual strings works as expected.</p>
 <p>Next time you meet a mysterious string ending in <code>=</code>, paste it into the decoder and see what it really says.</p>
@@ -403,7 +440,7 @@ a{color:#d9480f}
 <h2 id="json-tools">JSON tools</h2>
 <p>Format, validate, compress and escape JSON, convert between JSON and XML, YAML, Excel/CSV and GET parameters, and generate Java, Go and C# classes from a JSON sample. Start with the <a href="https://www.tvpps.com/json/">JSON formatter</a>.</p>
 <h2 id="encoding-and-hashing">Encoding and hashing</h2>
-<p>Encode and decode <a href="https://www.tvpps.com/base64/">Base64</a>, URL encoding, Unicode and ASCII; generate MD5, SHA and SHA-256 hashes; encrypt and decrypt with AES, DES, RC4 and TripleDES; and create passwords, <a href="https://www.tvpps.com/uuid/">UUIDs</a> and barcodes.</p>
+<p>Encode and decode <a href="https://www.tvpps.com/base64/">Base64</a>, URL encoding, Unicode and ASCII; generate <a href="./posts/md5-hash-generator-online/">MD5 hashes</a>, SHA and SHA-256 hashes; encrypt and decrypt with AES, DES, RC4 and TripleDES; and create passwords, <a href="https://www.tvpps.com/uuid/">UUIDs</a> and barcodes.</p>
 <h2 id="formatters-and-converters">Formatters and converters</h2>
 <p>Beautify or minify HTML, CSS, JavaScript, SQL, PHP, Java, Python and more. Test regular expressions, convert between HTML and Markdown, and switch text between camelCase and snake_case.</p>
 <h2 id="time-numbers-and-reference-tables">Time, numbers and reference tables</h2>
